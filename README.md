@@ -1,4 +1,6 @@
-#software1 
+Matthew Williams
+903027716
+
 # Install
 After XAMPP is set up the only steps needed to be taken to run this login page is:
 1.  Git clone the repo somewhere
